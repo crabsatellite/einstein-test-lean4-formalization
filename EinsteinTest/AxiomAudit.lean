@@ -1,11 +1,3 @@
-/-
-  Axiom-dependency report for the companion formalization.
-
-  The output identifies the assumptions used by each exported result.
-  Absence of `sorry` does not remove dependencies on the explicitly
-  listed external or construction bridges.
--/
-
 import EinsteinTest
 
 -- Set-theoretic strict-refutation layer.
@@ -26,15 +18,42 @@ import EinsteinTest
 #print axioms EinsteinTest.strict_witness_accepts
 #print axioms EinsteinTest.strict_witness_feasibility
 
--- Conditional Kolmogorov-complexity layer.
-#print axioms EinsteinTest.thm_emission
-#print axioms EinsteinTest.cor_rare
 
--- Broad-class recursion-theoretic layer.
-#print axioms EinsteinTest.thm_undecidable_sigma01_hard
-#print axioms EinsteinTest.Bridge_Halt_Iff_CandidateE2
-#print axioms EinsteinTest.thm_candidate_recognition_sigma01_hard
-#print axioms EinsteinTest.thm_undecidable_sigma02_upper
-#print axioms EinsteinTest.thm_undecidable_tarski_decidable
-#print axioms EinsteinTest.cor_no_universal
-#print axioms EinsteinTest.Bridge_Halt_Iff_Dist
+#print axioms EinsteinTest.Emission.rank_capacity
+#print axioms EinsteinTest.Emission.reciprocal_wait
+
+#print axioms EinsteinTest.Recognition.atom_iff
+#print axioms EinsteinTest.Recognition.candidate_iff
+#print axioms EinsteinTest.Recognition.dist_iff
+#print axioms EinsteinTest.Recognition.omit_computable
+#print axioms EinsteinTest.Recognition.two_quantifiers
+#print axioms EinsteinTest.Recognition.pulse_computable
+#print axioms EinsteinTest.Recognition.pulse_iff
+#print axioms EinsteinTest.Recognition.no_candidate_decider
+#print axioms EinsteinTest.Recognition.no_dist_decider
+
+#print axioms EinsteinTest.Recognition.prediction_dom
+#print axioms EinsteinTest.Recognition.compile_counterexamples
+#print axioms EinsteinTest.Recognition.simultaneous_reduction
+#print axioms EinsteinTest.Recognition.joint_hardness
+#print axioms EinsteinTest.Recognition.seenAt_computable
+#print axioms EinsteinTest.Recognition.flip_pos
+#print axioms EinsteinTest.Recognition.test_computable
+#print axioms EinsteinTest.Recognition.sign_test
+#print axioms EinsteinTest.Recognition.membership
+#print axioms EinsteinTest.Recognition.atomic_completeness
+
+#print axioms EinsteinTest.SubmissionCore.empirical_floor
+#print axioms EinsteinTest.SubmissionCore.dynamic_floor
+#print axioms EinsteinTest.SubmissionCore.no_certification
+#print axioms EinsteinTest.SubmissionCore.empirical_access
+
+#print axioms EinsteinTest.Repetition.survive_product
+#print axioms EinsteinTest.Repetition.survive_nonneg
+#print axioms EinsteinTest.Repetition.survive_le
+#print axioms EinsteinTest.Repetition.no_witness
+#print axioms EinsteinTest.Repetition.vanishing_failure_iff
+#print axioms EinsteinTest.Repetition.shrinking_product
+#print axioms EinsteinTest.Repetition.shrinking_limit
+#print axioms EinsteinTest.Repetition.no_positive_floor
+#print axioms EinsteinTest.Repetition.confidence_without_floor
